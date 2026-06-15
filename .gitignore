@@ -1,0 +1,13 @@
+# Compiled Binaries
+*.exe
+dpi_engine
+dpi_simple
+
+# Network Captures (Don't upload large packet dumps)
+*.pcap
+
+# Build Directories & Tooling leftovers
+build/
+install/
+.vscode/
+CMakeSettings.json
